@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slum-mapping"
+version = "1.0.0"
+description = "Slum mapping from satellite and street view images with fully convolutional networks"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["keras>=3.8", "numpy>=1.26,<2.4", "pillow>=10", "rasterio>=1.3", "tensorflow>=2.18"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["slum_mapping"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
